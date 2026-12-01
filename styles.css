@@ -78,9 +78,14 @@
   }
 
   .brand img {
-    inline-size: 2.5rem;
-    block-size: 2.5rem;
-    border-radius: 0.55rem;
+    inline-size: auto;
+    block-size: 2rem;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .brand img {
+      filter: brightness(0) invert(0.95);
+    }
   }
 
   nav ul {
