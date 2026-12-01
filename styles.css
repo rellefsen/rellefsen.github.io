@@ -69,6 +69,20 @@
     font-weight: 650;
   }
 
+  .brand a {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  .brand img {
+    inline-size: 2.5rem;
+    block-size: 2.5rem;
+    border-radius: 0.55rem;
+  }
+
   nav ul {
     display: flex;
     flex-wrap: wrap;
